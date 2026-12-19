@@ -3,7 +3,7 @@ name: existing-site
 description: Use when someone wants to connect an externally hosted website to Spronta, integrate content models in an existing checkout, or verify a deployed Spronta tag.
 ---
 
-# Keep an existing website and host
+# Connect an existing site
 
 Match the user’s domain to an accessible workspace and project with `list_websites`. Confirm the hosting mode with `get_site_settings`. Use workspaceId and projectId on subsequent calls for that project. For a new external connection, confirm the exact HTTPS origin and workspace before `connect_existing_website`. Only then set confirmed to true. Use the returned projectId from that point on. Registration keeps the current host and does not grant file access.
 

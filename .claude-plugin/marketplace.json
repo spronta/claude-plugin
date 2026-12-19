@@ -11,14 +11,22 @@
       "displayName": "Spronta",
       "source": "./plugins/spronta",
       "category": "Productivity",
-      "description": "Build and grow your site with Claude",
+      "description": "Build, grow and scale a website with Claude. Design landing pages, preview and publish changes, manage content and use website analytics to improve SEO.",
       "homepage": "https://www.spronta.com",
       "author": {
         "name": "Spronta Ltd",
         "email": "support@spronta.com",
         "url": "https://www.spronta.com"
       },
-      "keywords": ["websites", "content-models", "analytics", "seo", "site-health"]
+      "keywords": [
+        "website-builder",
+        "web-design",
+        "landing-pages",
+        "hosting",
+        "cms",
+        "website-analytics",
+        "seo"
+      ]
     }
   ]
 }

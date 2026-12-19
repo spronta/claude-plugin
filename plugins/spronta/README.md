@@ -2,40 +2,47 @@
 
 Build and grow your site with Claude
 
-Ask Claude to preview a page, draft an entry in your existing content model or find the pages that brought in the most traffic. Spronta uses your workspace permissions. You can also connect an existing site while keeping it with its current host.
+Build, grow and scale your website with Claude. Spronta is an AI website builder that hosts your site in the cloud. Describe your business, share a design you love or start with a few notes. Watch your first page take shape in chat.
 
-## Connect your account
+Try a new layout on mobile, leave comments on a private preview and publish when you're ready. Once you're live, see which pages bring in visitors, fix SEO issues and turn your best ideas into new content.
 
-1. In Claude or Cowork, open the plugin’s Connectors section and connect Spronta. In Claude Code, check the connection with `/mcp`. Your organization may need to enable the connector first.
-2. Complete sign-in through Spronta’s authorization screen. Keep passwords, codes and tokens out of chat.
-3. Ask “Which sites can I access in Spronta?” If several match, choose the intended workspace and domain before editing.
+New to Spronta? Create an account when you connect. Already have a website? Keep your current host and connect Spronta for content management and website analytics.
 
-Website previews require a supported Spronta-hosted site. Analytics needs data and the appropriate role. A published health report requires a completed scan. Where interactive panels are unavailable, Claude can summarize the results in text.
+## Get started
 
-## Try a task
+In Claude or Cowork, open the plugin’s Connectors section and connect Spronta. In Claude Code, open `/mcp` to check the Spronta connection. Complete sign-in through the browser and choose the account with access to your site. Never paste a token or password into a conversation.
 
-| In Claude Code | Example request |
-| --- | --- |
-| `/spronta:site` | Show my current pricing draft. Keep it private. |
-| `/spronta:existing-site` | Check whether my external site has reported a Spronta tag from the expected domain. |
-| `/spronta:content` | Show my content models and find entries with upcoming dates. |
-| `/spronta:analytics` | Which pages got the most views in the last 14 days? Include the counts. |
-| `/spronta:site-health` | Which issue affects the most pages? Show an example before making any changes. |
+For a new site, describe your business and what you want visitors to do. For an existing site, share the public domain or ask “Which sites can I access in Spronta?” If you belong to several workspaces, name the site or domain you want. Claude can open an interactive view where the client supports it. In a text-only client, Claude can summarize results and describe the next available action.
 
-A draft stays private until a separate release or sharing action. A preview link shared publicly may be accessible to anyone with the link. Confirm the target and revision before approving a release.
+## Try it
 
-## Data and permissions
+- “Help me build a website for my business. Ask me what you need, then show me a private preview.”
+- “Show me the current pricing draft. Keep it private.”
+- “I already host my site. Check whether the Spronta tag has reported from the correct domain.”
+- “Show my content calendar and find events with upcoming dates.”
+- “Compare traffic with the previous seven days. Which pages account for the difference?”
+- “Which site health issues affect the most pages? Show me an example before making any changes.”
 
-The bundled skills connect to [Spronta’s hosted MCP server](https://www.spronta.com/docs/agents-api/mcp-server/) at `https://app.spronta.com/mcp`. A tool call sends the selected site or workspace and the arguments needed for that task. These can include a date range, page path, content fields or edits to Spronta-hosted files. Results can include private website content, site reports or account and member details. Requested writes can modify records in the connected workspace. Enabled integrations may involve additional services.
+In Claude Code you can also start a workflow with `/spronta:site`, `/spronta:existing-site`, `/spronta:content`, `/spronta:analytics` or `/spronta:site-health`. Access depends on your Spronta role, site configuration and the tools your client exposes. Publishing may require a separate human review.
 
-The plugin contains no executable code, hooks or local server. In Claude Code, the existing-site workflow uses the project access you grant. Its setup check uses framework information and installation observations without uploading your checkout. Keep credentials and private source files local.
+## What the plugin uses
 
-## Troubleshooting
+The plugin contains Markdown skills and a single remote HTTP connector at [app.spronta.com/mcp](https://app.spronta.com/mcp). Calls send the selected workspace and site identifiers plus the arguments needed for the request. These can include a page route, a date range, model fields, draft content or proposed edits to Spronta-hosted files. Spronta returns relevant records, reports, checks and preview or review data. A requested write can create or change records in your workspace. A public preview link can expose a draft to anyone with that link.
 
-If a site is missing, check the signed-in account and workspace. If a tool is unavailable, refresh the connection and check your site permissions. For an interrupted save, ask Claude to inspect the latest revision before retrying.
+The plugin bundles no executable code, local server or installation hook. When you work in a checkout, Claude Code uses the project access you grant it. The setup workflow sends only the selected site and supported framework observations to Spronta. It does not upload a repository. Your deployment stays with your current host unless you separately choose otherwise.
 
-Read the [setup guide](https://www.spronta.com/docs/agents-api/mcp-server/) or email [support@spronta.com](mailto:support@spronta.com) with the action, approximate time and a redacted error. Report security concerns privately to [hello@spronta.com](mailto:hello@spronta.com). Never attach tokens or private preview links.
+## Usage analytics and product feedback
+
+Spronta uses PostHog to understand how its tools perform. MCP usage analytics are on by default and can include your Spronta account ID, tool and client names, task category, timing and success or failure. Ask “Turn off Spronta MCP usage analytics” to stop future usage metrics for your account across workspaces and clients. Past events and your website’s analytics stay unchanged.
+
+If you explicitly ask Claude to send product feedback, Spronta receives the message through PostHog. Include only what you want the Spronta team to read. Leave out passwords, prompts and private data.
+
+## Help
+
+If the site is missing, check your Spronta account and workspace. If a tool is missing, reconnect Spronta and refresh Claude’s tool list. After an interrupted save, ask Claude to check the latest revision before trying again. For support, email [support@spronta.com](mailto:support@spronta.com) with the operation, approximate time and a redacted error message.
 
 [Privacy policy](https://www.spronta.com/legal/privacy/) · [Terms of service](https://www.spronta.com/legal/terms/)
+
+Report security concerns privately to [hello@spronta.com](mailto:hello@spronta.com). Keep credentials, account details and private preview links out of issues and attachments.
 
 © 2026 Spronta Ltd. Proprietary. All rights reserved.

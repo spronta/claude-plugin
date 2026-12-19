@@ -1,33 +1,35 @@
-# Spronta for Claude
+# Spronta
 
-Build and grow your site with Claude
+Build and grow your site with Claude. Start with your idea for a website or connect one you already run.
 
-The [Spronta plugin](plugins/spronta/README.md) provides five skills and one remote connection to Spronta. Find a site, edit a private draft, work with content models, compare pageviews or investigate a health report.
+This marketplace contains the [Spronta plugin](plugins/spronta/README.md) from Spronta Ltd. The plugin includes five skills and connects to Spronta over HTTPS. It needs no local server, hooks or build step.
 
-## Install in Claude Code
+## Claude Code
 
-Run these commands in a terminal
+Register the Spronta marketplace and install the plugin.
 
 ```sh
 claude plugin marketplace add spronta/claude-plugin
 claude plugin install spronta@spronta-plugins
 ```
 
-From a local checkout, use `claude plugin marketplace add ./` instead. For a single session, use `claude --plugin-dir ./plugins/spronta`. Run `/mcp` to check the Spronta connection, finish sign-in and ask “Which websites can I access?”
+For a single session, run `claude --plugin-dir ./plugins/spronta` instead. Connect to create an account or sign in. Describe the site you want or name the one you already have.
 
-## Use in Claude or Cowork
+## Claude and Cowork
 
-Connect Spronta from the plugin’s Connectors section. For a private plugin upload where supported, archive the contents of `plugins/spronta/`, including the hidden `.claude-plugin/plugin.json` and `.mcp.json` files. Keep the marketplace manifest outside that archive.
+Use the standalone plugin in `plugins/spronta`. To prepare a ZIP for upload, archive the contents of that directory, including the hidden `.claude-plugin/plugin.json` and `.mcp.json` files. Keep the marketplace manifest outside the upload. Add the plugin under Customize, connect Spronta and complete sign-in.
 
-[Setup, example prompts and troubleshooting](plugins/spronta/README.md) · [Hosted MCP guide](https://www.spronta.com/docs/agents-api/mcp-server/)
+[Setup and examples](plugins/spronta/README.md) · [Connection guide](https://www.spronta.com/docs/agents-api/mcp-server/)
 
 ## Check the package
+
+You can validate both the marketplace and the plugin from the root of the repository.
 
 ```sh
 claude plugin validate --strict .
 claude plugin validate --strict ./plugins/spronta
 ```
 
-The package contains only documentation, skills and manifests. It needs no local server or setup script. Never add credentials, customer files, private preview links or account details to this repository. Report security concerns privately to [hello@spronta.com](mailto:hello@spronta.com) and leave sensitive details out of public issues.
+Report security concerns privately to [hello@spronta.com](mailto:hello@spronta.com). Keep credentials, account details and private preview links out of issues and attachments.
 
 © 2026 Spronta Ltd. Proprietary. All rights reserved.
