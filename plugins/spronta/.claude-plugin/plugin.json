@@ -1,0 +1,21 @@
+{
+  "name": "spronta",
+  "displayName": "Spronta",
+  "version": "1.0.0",
+  "description": "Build and grow your site with Claude",
+  "author": {
+    "name": "Spronta Ltd",
+    "email": "support@spronta.com",
+    "url": "https://www.spronta.com"
+  },
+  "homepage": "https://www.spronta.com",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "websites",
+    "content-models",
+    "analytics",
+    "seo",
+    "site-health"
+  ],
+  "repository": "https://github.com/spronta/claude-plugin"
+}

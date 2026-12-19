@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spronta": {
+      "type": "http",
+      "url": "https://app.spronta.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "spronta-plugins",
+  "owner": {
+    "name": "Spronta Ltd",
+    "email": "support@spronta.com"
+  },
+  "description": "Build and grow your site with Claude",
+  "plugins": [
+    {
+      "name": "spronta",
+      "displayName": "Spronta",
+      "source": "./plugins/spronta",
+      "category": "Productivity",
+      "description": "Build and grow your site with Claude",
+      "homepage": "https://www.spronta.com",
+      "author": {
+        "name": "Spronta Ltd",
+        "email": "support@spronta.com",
+        "url": "https://www.spronta.com"
+      },
+      "keywords": ["websites", "content-models", "analytics", "seo", "site-health"]
+    }
+  ]
+}
