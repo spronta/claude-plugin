@@ -35,6 +35,14 @@ The plugin contains Markdown skills and a single remote HTTP connector at [app.s
 
 The plugin bundles no executable code, local server or installation hook. When you work in a checkout, Claude Code uses the project access you grant it. The setup workflow sends only the selected site and supported framework observations to Spronta. It does not upload a repository. Your deployment stays with your current host unless you separately choose otherwise.
 
+## What you can do with your account
+
+Spronta checks your workspace role and site access. You can save drafts, send feedback to Spronta and create or revoke preview links. Anyone with a shared link can see that preview. Uploaded media, form endpoints and published content feeds can be public.
+
+With the right permissions, you can send invitations by email, change roles and site access, remove members, delete draft files, funnels or segments, and change domain redirects. Publishing a hosted site requires a signed-in review of that exact version. Owners and admins can publish or roll back content entries in the review panel. Spronta cannot make payments through this plugin.
+
+If site analytics are enabled, your team can see visits, page activity and engagement. Site operators are responsible for their privacy notices and consent settings. For live page sharing, Spronta asks the visitor first. They can choose **Share once** or **No thanks**. A visible **Stop sharing** button stays on the page while sharing is active. The view ends within 45 seconds and excludes typing and form values.
+
 ## Usage analytics and product feedback
 
 Spronta uses PostHog to understand how its tools perform. MCP usage analytics are on by default and can include your Spronta account ID, tool and client names, task category, timing and success or failure. Ask “Turn off Spronta MCP usage analytics” to stop future usage metrics for your account across workspaces and clients. Past events and your website’s analytics stay unchanged.

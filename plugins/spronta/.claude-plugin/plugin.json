@@ -1,7 +1,7 @@
 {
   "name": "spronta",
   "displayName": "Spronta",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Build, grow and scale a website with Claude. Design landing pages, preview and publish changes, manage content and use website analytics to improve SEO.",
   "author": {
     "name": "Spronta Ltd",
@@ -23,5 +23,6 @@
   "privacyPolicyUrl": "https://www.spronta.com/legal/privacy/",
   "supportUrl": "https://www.spronta.com/docs/",
   "documentationUrl": "https://www.spronta.com/docs/agents-api/mcp-server/",
-  "termsOfServiceUrl": "https://www.spronta.com/legal/terms/"
+  "termsOfServiceUrl": "https://www.spronta.com/legal/terms/",
+  "icon": "./.claude-plugin/icon.png"
 }
