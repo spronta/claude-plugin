@@ -8,13 +8,7 @@ New to Spronta? Create an account when you connect. Already have a website? Keep
 
 ## Get started
 
-In Claude Code 2.1.275 or later, run this command in your chat.
-
-```text
-/plugin install spronta --marketplace spronta/claude-plugin
-```
-
-In Claude or Cowork, open the plugin’s Connectors section and connect Spronta. In Claude Code, open `/mcp` to check the Spronta connection. Complete sign-in through the browser and choose the account with access to your site. Never paste a token or password into a conversation.
+Open Spronta in Claude’s plugin directory and choose **Add**. Under **Connectors**, choose **Spronta** and sign in through your browser. In Claude Code, check that Spronta is connected in the MCP menu. Never paste a token or password into a conversation.
 
 For a new site, describe your business and what you want visitors to do. For an existing site, share the public domain or ask “Which sites can I access in Spronta?” If you belong to several workspaces, name the site or domain you want. Claude can open an interactive view where the client supports it. In a text-only client, Claude can summarize results and describe the next available action.
 
@@ -27,11 +21,11 @@ For a new site, describe your business and what you want visitors to do. For an 
 - “Compare traffic with the previous seven days. Which pages account for the difference?”
 - “Which site health issues affect the most pages? Show me an example before making any changes.”
 
-In Claude Code you can also start a workflow with `/spronta:site`, `/spronta:existing-site`, `/spronta:content`, `/spronta:analytics` or `/spronta:site-health`. Access depends on your Spronta role, site configuration and the tools your client exposes. Review the selected version before you publish.
+Claude Code includes five Spronta skills for building a site, connecting an existing project, managing content, exploring analytics and checking site health. Access depends on your Spronta role, site configuration and the tools your client exposes. Review the selected version before you publish.
 
 ## What the plugin uses
 
-The plugin contains Markdown skills and a single remote HTTP connector at [app.spronta.com/mcp](https://app.spronta.com/mcp). Calls send the selected workspace and site identifiers plus the arguments needed for the request. These can include a page route, a date range, model fields, draft content or proposed edits to Spronta-hosted files. Spronta returns relevant records, reports, checks and preview or review data. A requested write can create or change records in your workspace. A public preview link can expose a draft to anyone with that link.
+The plugin contains Markdown skills and a single remote HTTP connector at [Spronta’s MCP endpoint](https://app.spronta.com/mcp). Calls send the selected workspace and site identifiers plus the arguments needed for the request. These can include a page route, a date range, model fields, draft content or proposed edits to Spronta-hosted files. Spronta returns relevant records, reports, checks and preview or review data. A requested write can create or change records in your workspace. A public preview link can expose a draft to anyone with that link.
 
 The plugin bundles no executable code, local server or installation hook. When you work in a checkout, Claude Code uses the project access you grant it. The setup workflow sends only the selected site and supported framework observations to Spronta. It does not upload a repository. Your deployment stays with your current host unless you separately choose otherwise.
 
