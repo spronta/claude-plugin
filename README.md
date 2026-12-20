@@ -23,7 +23,7 @@ Use the standalone plugin in `plugins/spronta`. To prepare a ZIP for upload, arc
 
 ## Check the package
 
-You can validate both the marketplace and the plugin from the root of the repository.
+Run these checks from the repository root with Claude Code 2.1.353 or later. Earlier validators may flag the directory privacy link as an unknown field.
 
 ```sh
 claude plugin validate --strict .

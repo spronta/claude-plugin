@@ -1,14 +1,18 @@
 # Spronta
 
-Build and grow your site with Claude
-
-Build, grow and scale your website with Claude. Spronta is an AI website builder that hosts your site in the cloud. Describe your business, share a design you love or start with a few notes. Watch your first page take shape in chat.
+Build, grow and scale your website with Claude. Spronta hosts your site in the cloud. Describe your business, share a design you love or start with a few notes. Watch your first page take shape in chat.
 
 Try a new layout on mobile, leave comments on a private preview and publish when you're ready. Once you're live, see which pages bring in visitors, fix SEO issues and turn your best ideas into new content.
 
 New to Spronta? Create an account when you connect. Already have a website? Keep your current host and connect Spronta for content management and website analytics.
 
 ## Get started
+
+In Claude Code 2.1.275 or later, run this command in your chat.
+
+```text
+/plugin install spronta --marketplace spronta/claude-plugin
+```
 
 In Claude or Cowork, open the plugin’s Connectors section and connect Spronta. In Claude Code, open `/mcp` to check the Spronta connection. Complete sign-in through the browser and choose the account with access to your site. Never paste a token or password into a conversation.
 
@@ -23,7 +27,7 @@ For a new site, describe your business and what you want visitors to do. For an 
 - “Compare traffic with the previous seven days. Which pages account for the difference?”
 - “Which site health issues affect the most pages? Show me an example before making any changes.”
 
-In Claude Code you can also start a workflow with `/spronta:site`, `/spronta:existing-site`, `/spronta:content`, `/spronta:analytics` or `/spronta:site-health`. Access depends on your Spronta role, site configuration and the tools your client exposes. Publishing may require a separate human review.
+In Claude Code you can also start a workflow with `/spronta:site`, `/spronta:existing-site`, `/spronta:content`, `/spronta:analytics` or `/spronta:site-health`. Access depends on your Spronta role, site configuration and the tools your client exposes. Review the selected version before you publish.
 
 ## What the plugin uses
 
